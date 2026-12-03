@@ -1,0 +1,56 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccccccc}
+\toprule
+Scenario & Prior & $\mathrm{VI}_{\hat{z}}$ & $\overline{\mathrm{VI}}$ & $K^*$ & NMI & ARI & FDR & FNR & WAIC & DIC & Brier \\
+\midrule
+Horizontal extreme & DM & \textbf{0.000} & 0.001 & 5.0 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 493.7 & 492.0 & \textbf{0.0463} \\
+ & DP & \textbf{0.000} & 0.001 & 5.0 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 493.7 & 492.0 & \textbf{0.0463} \\
+ & GN & \textbf{0.000} & \textbf{0.000} & 5.0 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 493.6 & 491.9 & \textbf{0.0463} \\
+ & MFM & \textbf{0.000} & 0.001 & 5.0 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & \textbf{493.1} & \textbf{491.5} & \textbf{0.0463} \\
+ & PCPP & \textbf{0.000} & \textbf{0.000} & 5.0 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 493.5 & 491.9 & \textbf{0.0463} \\
+ & PY & \textbf{0.000} & 0.001 & 5.0 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 493.7 & 492.0 & \textbf{0.0463} \\
+\midrule
+Horizontal usual & DM & 0.422 & 0.679 & 4.4 & 0.857 & 0.856 & 0.166 & 0.050 & 1436.8 & 1357.3 & 0.1911 \\
+ & DP & 0.519 & 0.684 & 4.4 & 0.813 & 0.717 & 0.332 & \textbf{0.039} & 1438.0 & 1338.3 & 0.1917 \\
+ & GN & 0.547 & 0.656 & 3.8 & 0.801 & 0.716 & 0.334 & \textbf{0.039} & 1437.9 & \textbf{1335.5} & 0.1942 \\
+ & MFM & 0.519 & 0.690 & 4.3 & 0.813 & 0.717 & 0.332 & \textbf{0.039} & 1437.4 & 1340.7 & 0.1926 \\
+ & PCPP & \textbf{0.309} & \textbf{0.571} & 3.9 & \textbf{0.896} & \textbf{0.896} & \textbf{0.120} & \textbf{0.039} & \textbf{1426.3} & 1350.1 & \textbf{0.1909} \\
+ & PY & 0.519 & 0.677 & 4.2 & 0.813 & 0.717 & 0.332 & \textbf{0.039} & 1438.1 & 1343.4 & 0.1926 \\
+\midrule
+Mixed extreme & DM & \textbf{0.000} & 0.038 & 5.5 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 899.3 & 890.3 & 0.1079 \\
+ & DP & \textbf{0.000} & 0.042 & 5.6 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 899.0 & 889.4 & 0.1078 \\
+ & GN & \textbf{0.000} & 0.023 & 5.3 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 898.7 & 892.5 & 0.1083 \\
+ & MFM & \textbf{0.000} & 0.050 & 5.7 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 899.8 & \textbf{888.5} & \textbf{0.1076} \\
+ & PCPP & \textbf{0.000} & \textbf{0.003} & 5.0 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & \textbf{896.3} & 894.8 & 0.1090 \\
+ & PY & \textbf{0.000} & 0.038 & 5.5 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 898.9 & 890.1 & 0.1079 \\
+\midrule
+Mixed usual & DM & 0.696 & 1.017 & 6.3 & 0.787 & 0.711 & 0.180 & \textbf{0.278} & 1543.8 & 1500.2 & 0.1941 \\
+ & DP & 0.769 & 1.025 & 6.4 & 0.767 & 0.700 & 0.176 & 0.297 & 1543.4 & 1504.6 & 0.1937 \\
+ & GN & 0.806 & 1.090 & 7.0 & 0.762 & 0.674 & 0.180 & 0.332 & 1546.1 & \textbf{1495.0} & \textbf{0.1904} \\
+ & MFM & 0.846 & 1.055 & 7.0 & 0.755 & 0.668 & 0.172 & 0.347 & 1543.7 & 1511.3 & 0.1917 \\
+ & PCPP & \textbf{0.584} & \textbf{0.943} & 5.3 & \textbf{0.827} & \textbf{0.759} & \textbf{0.092} & \textbf{0.278} & \textbf{1539.0} & 1514.6 & 0.1936 \\
+ & PY & 0.696 & 1.015 & 6.3 & 0.787 & 0.711 & 0.180 & \textbf{0.278} & 1542.3 & 1499.1 & 0.1942 \\
+\midrule
+Vertical extreme & DM & \textbf{0.000} & 0.025 & 5.3 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 1010.7 & 1004.7 & 0.1252 \\
+ & DP & \textbf{0.000} & 0.025 & 5.3 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 1010.2 & 1004.5 & 0.1252 \\
+ & GN & \textbf{0.000} & 0.015 & 5.1 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & \textbf{1009.0} & 1005.3 & 0.1255 \\
+ & MFM & \textbf{0.000} & 0.029 & 5.3 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 1010.9 & \textbf{1004.0} & \textbf{0.1251} \\
+ & PCPP & \textbf{0.000} & \textbf{0.007} & 5.0 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 1009.2 & 1006.9 & 0.1257 \\
+ & PY & \textbf{0.000} & 0.024 & 5.3 & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} & \textbf{0.000} & 1010.3 & 1004.5 & 0.1252 \\
+\midrule
+Vertical usual & DM & 1.799 & \textbf{1.862} & 5.5 & 0.423 & \textbf{0.288} & 0.574 & \textbf{0.533} & 1632.8 & 1540.8 & 0.2180 \\
+ & DP & 1.943 & 1.892 & 5.9 & 0.413 & 0.216 & 0.610 & 0.637 & 1631.4 & 1529.7 & 0.2171 \\
+ & GN & 2.207 & 2.242 & 26.8 & \textbf{0.562} & 0.053 & \textbf{0.389} & 0.958 & \textbf{1552.9} & \textbf{1450.6} & \textbf{0.1453} \\
+ & MFM & 1.914 & 1.944 & 6.6 & 0.442 & 0.196 & 0.611 & 0.683 & 1630.2 & 1520.0 & 0.2146 \\
+ & PCPP & \textbf{1.746} & 1.953 & 5.5 & 0.523 & 0.284 & 0.478 & 0.676 & 1636.4 & 1535.4 & 0.2124 \\
+ & PY & 1.854 & 1.892 & 5.6 & 0.417 & 0.267 & 0.585 & 0.560 & 1634.9 & 1542.6 & 0.2175 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Comparison of Bayesian SBM performance across partition priors and simulation scenarios. Lower values are better for $\mathrm{VI}_{\hat{z}} = \mathrm{VI}(\hat{\mathbf{z}}, \mathbf{z}_0)$, posterior mean $\overline{\mathrm{VI}}$, FDR, FNR, WAIC, DIC, and Brier score. Higher values are better for NMI and ARI. $K^*$ denotes the posterior mean number of occupied blocks, and boldface indicates the best performance within each scenario.}
+\label{tab:sbm_simulation_summary}
+\end{table}

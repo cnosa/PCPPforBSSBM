@@ -37,32 +37,30 @@ def pattern_horizontal():
     np.fill_diagonal(P, 0.75)
     return P
 def pattern_vertical():
-    P = np.full((5, 5), 0.25)
-    pairs = [(0, 1), (2, 3), (1, 4), (3, 4)]
-    for a, b in pairs:
-        P[a, b] = P[b, a] = 0.75
-    np.fill_diagonal(P, 0.75)
+    P = np.array([
+        [0.25, 0.75, 0.65, 0.55, 0.70],
+        [0.75, 0.25, 0.60, 0.70, 0.55],
+        [0.65, 0.60, 0.25, 0.75, 0.65],
+        [0.55, 0.70, 0.75, 0.25, 0.60],
+        [0.70, 0.55, 0.65, 0.60, 0.25]
+    ])
     return P
 def pattern_mixed():
     P = np.full((5, 5), 0.25)
-    pairs = [(0, 2), (1, 3), (2, 3), (2, 4), (3, 4)]
-    for a, b in pairs:
-        P[a, b] = P[b, a] = 0.75
-    np.fill_diagonal(P, 0.75)
+    P[0, 0] = 0.75
+    P[1, 1] = 0.75
+    P[2, 3] = 0.75
+    P[3, 2] = 0.75
+    P[0, 4] = P[4, 0] = 0.50
+    P[1, 4] = P[4, 1] = 0.50
+    P[2, 4] = P[4, 2] = 0.50
+    P[3, 4] = P[4, 3] = 0.50
+    P[4, 4] = 0.50  
     return P
 patterns = {"Horizontal": pattern_horizontal(), "Vertical": pattern_vertical(), "Mixed": pattern_mixed()}
-def transform_probabilities(P_base, p_in, p_out):
-    P_new = np.empty_like(P_base, dtype=float)
-    for i in range(P_base.shape[0]):
-        for j in range(P_base.shape[1]):
-            if i == j:
-                P_new[i, j] = p_in
-            else:
-                if P_base[i, j] > 0.25:
-                    P_new[i, j] = p_in
-                else:
-                    P_new[i, j] = p_out
-    return P_new
+def transform_probabilities(P_base, p_high, p_low):
+    P_new = p_low + ((P_base - 0.25) / (0.75 - 0.25)) * (p_high - p_low)
+    return np.clip(P_new, 0, 1)
 scenario_config = {
     "Horizontal_usual": {"pattern": "Horizontal", "p_in": 0.75, "p_out": 0.25, "seed": 101},
     "Vertical_usual": {"pattern": "Vertical","p_in": 0.75,"p_out": 0.25,"seed": 102},
